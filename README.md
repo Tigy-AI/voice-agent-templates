@@ -1,20 +1,26 @@
-# Voice agent prompts · Prompts para agentes de voz
+**English** · [Português do Brasil](README.pt-BR.md)
 
-**[Tigy AI](https://tigyai.com/)** · English & Português do Brasil
+# Voice agent prompts
 
-Choose a persona and replace each bracketed field and its hint with your business details. Replace `[BUSINESS]` everywhere it appears. Keep the suggested name or change it throughout the prompt, then paste the text into your agent’s instructions. Each prompt works as a conversation without connected tools.
+Explore eight English prompts for [Tigy AI](https://tigyai.com/en-US). Each includes a named persona, a seven-step call flow, a sample conversation, and guidance for handling unexpected requests.
 
-Escolha uma persona e substitua cada campo entre colchetes e sua descrição pelos dados da empresa. Troque `[EMPRESA]` em todas as ocorrências. Mantenha o nome sugerido ou altere-o em todo o texto antes de colar o prompt nas instruções do agente. Os prompts permitem conversar sem conectar ferramentas.
+## Choose an agent
 
-| English | Português do Brasil |
+| Agent | Prompt |
 | --- | --- |
-| [Maya · Front desk](en/receptionist.txt) | [Clara · Recepção](pt-BR/recepcao.txt) |
-| [Sofia · Appointment changes](en/appointments.txt) | [Sofia · Agendamentos](pt-BR/agendamentos.txt) |
-| [Jordan · Order tracking](en/order-status.txt) | [Rafa · Rastreamento de pedidos](pt-BR/rastreamento.txt) |
-| [Avery · Returns and exchanges](en/returns.txt) | [Bia · Trocas e devoluções](pt-BR/trocas.txt) |
-| [Alex · Sales discovery](en/sales.txt) | [Dani · Atendimento comercial](pt-BR/vendas.txt) |
-| [Sam · Technical support](en/technical-support.txt) | [Cris · Suporte técnico](pt-BR/suporte-tecnico.txt) |
-| [Olivia · Restaurant reservations](en/restaurant.txt) | [Lia · Reservas em restaurante](pt-BR/restaurante.txt) |
-| [Jamie · Customer feedback](en/feedback.txt) | [Lu · Pesquisa de satisfação](pt-BR/satisfacao.txt) |
+| Maya | [Front desk](en/receptionist.txt) |
+| Sofia | [Appointment changes](en/appointments.txt) |
+| Jordan | [Order tracking](en/order-status.txt) |
+| Avery | [Returns and exchanges](en/returns.txt) |
+| Alex | [Sales discovery](en/sales.txt) |
+| Sam | [Technical support](en/technical-support.txt) |
+| Olivia | [Restaurant reservations](en/restaurant.txt) |
+| Jamie | [Customer feedback](en/feedback.txt) |
 
-[Create your first agent](https://tigyai.com/docs/getting-started/first-agent) · [Crie seu primeiro agente](https://tigyai.com/docs/pt/getting-started/first-agent)
+## Try a browser call
+
+1. Open a prompt and copy the full text into your [agent’s instructions](https://tigyai.com/docs/getting-started/first-agent).
+2. Replace the bracketed fields and their hints with your business details. Update every occurrence of `[BUSINESS]`. If you rename the agent, change the name in the greeting and sample conversation too.
+3. Start a browser call. Try a common request, then change one detail mid-call. For example, ask Sofia to move a Friday appointment to Monday, then switch to Tuesday.
+
+The prompts work without integrations. To check live availability or update a booking, [connect your tools](https://tigyai.com/docs/getting-started/add-tools-and-knowledge-base) and adapt the agent’s instructions to match what those tools can do.
